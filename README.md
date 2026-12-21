@@ -4,7 +4,7 @@
 
 📍 Based in Ahmedabad, Gujarat, India
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-harshil--shah-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshil-shahba20721b6)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-harshil--shah-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshil-shah-ba20721b6/)
 [![Website](https://img.shields.io/badge/Website-harshil.linklee.in-111111?style=flat&logo=safari&logoColor=white)](https://harshil.linklee.in)
 [![Email](https://img.shields.io/badge/Email-harshilshah1110@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:harshilshah1110@gmail.com)
 
